@@ -8,7 +8,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def health():
-    return jsonify({"satus": "healthy", "service": "devops-pipeline-demo-v2"})
+    return jsonify({"satus": "healthy", "service": "devops-pipeline-demo"})
 
 @app.route("/info")
 def info():
